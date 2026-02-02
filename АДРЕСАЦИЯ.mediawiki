@@ -1,0 +1,27 @@
+Заходим и настраиваем nano /etc/network/interfaces
+
+ISP
+
+<img width="463" height="173" alt="Снимок экрана 2026-02-02 111115" src="https://github.com/user-attachments/assets/cd33f870-1e7b-48de-af34-f6f44c21b024" />
+
+HQ-RTR
+
+<img width="233" height="593" alt="Снимок экрана 2026-02-02 111337" src="https://github.com/user-attachments/assets/f69ca94d-346b-45c5-98be-eb8dd2bf28be" />
+
+BR-RTR
+
+<img width="336" height="293" alt="image" src="https://github.com/user-attachments/assets/91c16c6a-c1f9-4877-aae2-ad5a9f184119" />
+
+HQ-SRV
+
+<img width="217" height="77" alt="image" src="https://github.com/user-attachments/assets/c7d58e95-a580-4f89-833a-78a74af9418c" />
+
+BR-SRV
+
+<img width="201" height="78" alt="image" src="https://github.com/user-attachments/assets/fc4b78cd-9a74-4892-8bf9-f71bc4b14528" />
+
+HQ-CLI 
+Тут оставляем dhcp, после настройки на роутере, нужно будет зайти на клиента и сделать рестарт нетворкинга
+
+НА ВСЕХ УСТРОЙСТВАХ ПОСЛЕ ВЫДАЧИ АЙПИ - systemctl restart networking
+если есть ошибка перепроверяй на ошибки в конфигурации 
